@@ -1,0 +1,24 @@
+# Swin Transformer - Production Dependencies
+# Core
+torch>=1.10.0
+torchvision>=0.11.0
+einops>=0.6.0
+timm>=0.9.0
+
+# Configuration
+pyyaml>=6.0
+yacs>=0.1.8
+
+# Training
+tensorboard>=2.10.0
+scipy>=1.7.0
+
+# Utilities
+fvcore>=0.1.5    # FLOPs counting
+numpy>=1.21.0
+pillow>=9.0.0
+tqdm>=4.64.0
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0

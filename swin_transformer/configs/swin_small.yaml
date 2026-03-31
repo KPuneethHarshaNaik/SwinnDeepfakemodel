@@ -1,0 +1,30 @@
+# ============================================================
+# Swin-Small Configuration
+# ============================================================
+# ~50M params | 8.7G FLOPs @ 224×224
+# Benchmark: ~83.0% top-1 accuracy on ImageNet-1K
+# ============================================================
+
+MODEL:
+  EMBED_DIM: 96
+  DEPTHS: [2, 2, 18, 2]
+  NUM_HEADS: [3, 6, 12, 24]
+  WINDOW_SIZE: 7
+  MLP_RATIO: 4.0
+  QKV_BIAS: true
+  DROP_PATH_RATE: 0.2
+  PATCH_SIZE: 4
+  PATCH_NORM: true
+  APE: false
+  VERSION: "v2"
+
+DATA:
+  IMG_SIZE: 224
+  NUM_CLASSES: 1000
+
+TRAIN:
+  EPOCHS: 300
+  WARMUP_EPOCHS: 20
+  LR: 0.0005
+  WEIGHT_DECAY: 0.05
+  CLIP_GRAD: 5.0
